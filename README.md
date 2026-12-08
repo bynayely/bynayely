@@ -3,52 +3,41 @@
   <img src="./banner.png" alt="Nayely Núñez" width="100%" />
 </p>
 
-<h3 align="center">UX/UI Designer & Digital Product Design</h3>
+<h3 align="center">UX/UI & Digital Product Designer</h3>
 
 <p align="center">
-  Creative thinking. Human-centered design. Technical perspective.
+  <i>Making the complex feel simple.</i>
 </p>
 
-## About me
+## ✦ About me
 
 I'm Nayely, a UX/UI Designer with a background in 
 Software Engineering.
 
-I enjoy transforming complex ideas into intuitive, functional,
+I enjoy transforming complex ideas into intuitive, functional, 
 and visually engaging digital experiences.
 
-My approach combines creativity, technology, and 
-user-centered design.
+My approach combines creativity, technology, 
+and user-centered design.
 
-## What I do
+## ✦ What I do
 
-- User Interface Design
-- User Experience Design
-- Wireframing & Prototyping
-- Design Systems
-- Responsive Design
-- Interface Redesign
+![UI Design](https://img.shields.io/badge/UI%20Design-E879A9?style=for-the-badge)
+![UX Design](https://img.shields.io/badge/UX%20Design-8B5CF6?style=for-the-badge)
+![Wireframing & Prototyping](https://img.shields.io/badge/Wireframing%20%26%20Prototyping-F59E0B?style=for-the-badge)
+![Design Systems](https://img.shields.io/badge/Design%20Systems-2563EB?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-0D9488?style=for-the-badge)
+![Interface Redesign](https://img.shields.io/badge/Interface%20Redesign-F97360?style=for-the-badge)
 
-## Selected Projects
+## ✦ Selected Projects
 
 Currently building my design portfolio.
 
-## Tools
+## ✦ My creative toolkit
 
-Figma - FigJam - Adobe XD - Zeplin - Canva - GitHub 
-
-
-<!--
-**bynayely/bynayely** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![FigJam](https://img.shields.io/badge/FigJam-9747FF?style=for-the-badge&logo=figma&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-750054?style=for-the-badge&logo=adobexd&logoColor=white)
+![Zeplin](https://img.shields.io/badge/Zeplin-FDBD39?style=for-the-badge&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00B8C9?style=for-the-badge&logo=canva&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
